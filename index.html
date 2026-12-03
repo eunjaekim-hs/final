@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>김은재의 포트폴리오</title>
+  <meta name="description" content="한신대학교 소프트웨어학과 김은재의 프론트엔드 포트폴리오입니다.">
+  <link rel="canonical" href="https://eunjaekim-hs.github.io/final/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="김은재의 포트폴리오">
+  <meta property="og:description" content="한신대학교 소프트웨어학과 김은재의 프론트엔드 포트폴리오입니다.">
+  <meta property="og:image" content="https://eunjaekim-hs.github.io/final/og-image.png">
+  <meta property="og:url" content="https://eunjaekim-hs.github.io/final/">
+  <meta property="og:site_name" content="김은재의 포트폴리오">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="index.html"><img src="images/logo.png" alt="" width="36" height="36">김은재</a>
+    <nav>
+      <a href="about.html">소개</a>
+      <a href="index.html#projects">프로젝트</a>
+      <a href="index.html#contact">연락처</a>
+      <button id="theme" type="button">다크 모드</button>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">FRONTEND PORTFOLIO</p>
+      <h1>김은재의 포트폴리오</h1>
+      <p>한신대학교 소프트웨어학과에서 공부하며 웹 화면을 만듭니다.</p>
+      <a class="button" href="#projects">프로젝트 보기</a>
+    </section>
+
+    <section id="projects">
+      <h2>프로젝트</h2>
+      <div class="filters">
+        <button type="button" data-filter="all" aria-pressed="true">전체</button>
+        <button type="button" data-filter="team" aria-pressed="false">팀 프로젝트</button>
+        <button type="button" data-filter="class" aria-pressed="false">수업 실습</button>
+      </div>
+      <div class="grid">
+        <article class="card" data-cat="team">
+          <img src="images/capstone.png" alt="청년주거 핏" width="800" height="450">
+          <div>
+            <h3>청년주거 핏</h3>
+            <p>데이터 기반 청년 공공임대주택 자격 판정·맞춤 주택 추천 플랫폼. 캡스톤디자인 팀 온기에서 프론트엔드를 맡고 있습니다.</p>
+            <ul class="chips"><li>캡스톤</li><li>프론트엔드</li></ul>
+            <span class="muted">진행 중</span>
+          </div>
+        </article>
+        <article class="card" data-cat="class">
+          <img src="images/burger.png" alt="Burger House" width="800" height="450">
+          <div>
+            <h3>Burger House</h3>
+            <p>Flexbox·Grid·반응형 디자인을 적용한 버거 가게 랜딩 페이지.</p>
+            <ul class="chips"><li>HTML</li><li>CSS</li></ul>
+            <a href="https://github.com/eunjaekim-hs/hswb-week09" target="_blank" rel="noopener">GitHub에서 보기</a>
+          </div>
+        </article>
+        <article class="card" data-cat="class">
+          <img src="images/week04.png" alt="자기소개 페이지" width="800" height="450">
+          <div>
+            <h3>자기소개 페이지</h3>
+            <p>시맨틱 태그와 표로 구성한 자기소개 페이지.</p>
+            <ul class="chips"><li>HTML</li></ul>
+            <a href="https://github.com/eunjaekim-hs/hswb-week04" target="_blank" rel="noopener">GitHub에서 보기</a>
+          </div>
+        </article>
+        <article class="card" data-cat="class">
+          <img src="images/week03.png" alt="HTML 문서 작성 실습" width="800" height="450">
+          <div>
+            <h3>HTML 문서 작성 실습</h3>
+            <p>시맨틱 태그 활용과 웹 접근성 연습.</p>
+            <ul class="chips"><li>HTML</li><li>접근성</li></ul>
+            <a href="https://github.com/eunjaekim-hs/hswb-week03" target="_blank" rel="noopener">GitHub에서 보기</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>사용 기술</h2>
+      <ul class="chips big">
+        <li>HTML5</li><li>CSS3</li><li>Flexbox</li><li>Grid</li><li>JavaScript</li><li>GitHub Pages</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>연락처</h2>
+      <p><a href="mailto:kejkej1103@gmail.com">kejkej1103@gmail.com</a></p>
+      <p><a href="https://github.com/eunjaekim-hs" target="_blank" rel="noopener">github.com/eunjaekim-hs</a></p>
+    </section>
+  </main>
+  <footer>© 2026 김은재</footer>
+</body>
+</html>
